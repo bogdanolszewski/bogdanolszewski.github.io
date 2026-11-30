@@ -367,6 +367,12 @@ h2 { margin-bottom: 0; font-size: clamp(2.5rem, 4.5vw, 4.15rem); font-weight: 57
 .coffee-link { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 0.8rem; border: 1px solid rgba(194, 240, 122, 0.4); border-radius: 999px; color: #e6ebee; font-size: 0.72rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease; }
 .coffee-link:hover, .coffee-link:focus-visible { border-color: var(--lime); background: rgba(194, 240, 122, 0.08); color: var(--lime); }
 .coffee-icon { font-size: 0.85rem; line-height: 1; }
+.site-nav a[aria-current="page"] { color: var(--lime); }
+
+.construction { display: grid; align-content: center; min-height: calc(100vh - 172px); padding-block: 5rem; }
+.construction h1 { margin-bottom: 1.4rem; font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 580; letter-spacing: -0.075em; line-height: 0.99; }
+.construction .hero-lede { margin-bottom: 2rem; }
+.construction-bar { width: min(100%, 420px); height: 10px; margin-bottom: 2.2rem; border-radius: 999px; background: repeating-linear-gradient(-45deg, var(--lime) 0 12px, transparent 12px 24px); opacity: 0.55; }
 
 @media (min-width: 1440px) {
   .hero { min-height: 710px; }

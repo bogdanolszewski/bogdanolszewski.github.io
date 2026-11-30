@@ -17,6 +17,7 @@ If Python's launcher is unavailable, use any static file server that serves this
 ## Project structure
 
 - `index.html`, `styles.css`, and `script.js` contain the site.
+- `music/` is the music section (currently an under-construction page). Add subpages as `music/<name>/index.html`; they share `styles.css` and `script.js`.
 - `assets/images/` contains the profile photo and Deneb example image.
 - `assets/illustrations/` contains the portfolio's SVG artwork.
 - `assets/logos/` contains displayed technology logos; `assets/logos/source/` preserves unused original logo files.
