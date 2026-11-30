@@ -22,12 +22,11 @@ If Python's launcher is unavailable, use any static file server that serves this
 - `assets/logos/` contains displayed technology logos; `assets/logos/source/` preserves unused original logo files.
 - `assets/icons/` contains the site favicon.
 - `reference/` contains the résumé PDF and its text extraction for private reference.
-- `cv/` contains the public résumé page (`index.html`) and its PDF. It omits the phone number and the RODO clause.
-- `resume/` contains private, job-tailored résumé versions. It is git-ignored.
+- `resume/` contains private, job-tailored résumé versions (HTML source and PDF). It is git-ignored; résumés are shared directly, not published on the site.
 
 ## Publishing
 
-The site is published with GitHub Pages from the `main` branch of `bogdanolszewski/bogdanolszewski.github.io` at <https://bogdanolszewski.github.io/>. `.gitignore` excludes `reference/` and `resume/`. To regenerate `cv/Bogdan-Olszewski-Resume.pdf`, print `cv/index.html` to PDF from Edge (headers and footers off).
+The site is published with GitHub Pages from the `main` branch of `bogdanolszewski/bogdanolszewski.github.io` at <https://bogdanolszewski.github.io/>. `.gitignore` excludes `reference/` and `resume/`. To export a résumé PDF, print its HTML source to PDF from Edge (headers and footers off).
 
 ## Before publishing
 
